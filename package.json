@@ -1,0 +1,19 @@
+{
+  "name": "apple-health-pipeline",
+  "version": "1.0.0",
+  "description": "Data pipeline for importing Apple Health XML exports into PostgreSQL",
+  "type": "module",
+  "scripts": {
+    "import": "node --env-file=.env import-health-data.js",
+    "import:full": "node --env-file=.env import-health-data.js --full",
+    "import:dry-run": "node --env-file=.env import-health-data.js --dry-run"
+  },
+  "dependencies": {
+    "pg": "^8.13.1",
+    "xml-stream": "^0.4.5"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT"
+}
